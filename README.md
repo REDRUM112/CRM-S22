@@ -10,7 +10,7 @@
 <img width="200" height="350" alt="unknownapps" src="https://github.com/user-attachments/assets/293fc040-4d02-4f50-81c8-732e48300275" />
 
 
-4. Telecharger et installer le [CRM](https://drive.google.com/file/d/1ClaGYDrjjOsovEF-8hOxOtub6lURbCHX/view?usp=drivesdk)
+4. Telecharger et installer le [CRM](https://github.com/REDRUM112/CRM-S22/releases/download/V1/crm-s22.apk)
 
 
 # Guide Installation iOS (Temporaire)
